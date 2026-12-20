@@ -1,12 +1,13 @@
 
-name: Build MotoLine AI APK
+name: MotoLine AI - Test
 
-on:
+'on':
+  push:
   workflow_dispatch:
 
 jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - name: Verifica avvio
-        run: echo "MotoLine AI workflow avviato correttamente"
+      - name: Verifica
+        run: echo "Workflow funzionante"
